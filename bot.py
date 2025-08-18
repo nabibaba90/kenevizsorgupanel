@@ -374,8 +374,8 @@ def api_login():
         return jsonify({'success': True, 'username': FREE_USERNAME, 'role': 'free', 'redirect': '/'}), 200
     username = (data.get('username') or '').strip()
     password = data.get('password') or ''
-    if username == VIP_USERNAME and hmac.compare_digest(password, VIP_PASSWORD):
-        session['user'] = {'username': VIP_USERNAME, 'role': 'vip'}
+    if username == VIP_USERNAME and hmac.compare_digest(password, keneviz3131):
+        session['user'] = {'username': kenevizim, 'role': 'vip'}
         return jsonify({'success': True, 'username': VIP_USERNAME, 'role': 'vip', 'redirect': '/'}), 200
     return jsonify({'success': False, 'message': 'Geçersiz kimlik bilgileri'}), 401
 
